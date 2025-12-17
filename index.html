@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passaporte Italiano - Aula 13</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fcfcfc;
+      color: #333;
+      line-height: 1.7;
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Lora', serif;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 30px;
+      padding: 15px;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+      color: #333;
+      border: 1px solid #ddd;
+    }
+    h2 {
+      color: #005a2c; /* Verde escuro */
+      border-bottom: 2px solid #CD212A; /* Vermelho */
+      padding-bottom: 5px;
+      margin-top: 40px;
+    }
+    h3 {
+      color: #b21b22; /* Vermelho escuro */
+    }
+    code {
+      background: #eef8f2;
+      padding: 3px 7px;
+      border-radius: 5px;
+      font-size: 0.95em;
+      border: 1px solid #d0e8d9;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 25px 0;
+      font-size: 1em;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+      vertical-align: middle;
+    }
+    th {
+      background-color: #008C45; /* Verde */
+      color: white;
+      font-weight: 600;
+    }
+    tr:nth-child(even) {
+      background-color: #f8f8f8;
+    }
+    /* Estilo atualizado para o botão de áudio */
+    .audio-link {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      text-decoration: none;
+      font-size: 1.3em;
+      display: inline-block;
+      margin-top: 5px;
+      color: #CD212A;
+      transition: transform 0.2s;
+    }
+    .audio-link:hover {
+        transform: scale(1.2);
+    }
+    .audio-link:focus {
+        outline: none;
+    }
+    .nota-gramatical, .nota-dica, .bloco-cultural {
+      background: #fdfbeA;
+      border-left: 5px solid #008C45; /* Verde */
+      padding: 15px 20px;
+      margin: 25px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .nota-dica { border-left-color: #CD212A; background: #fff0f1; }
+    .bloco-cultural { border-left-color: #005a2c; background: #eef8f2; }
+    .secao-exercicios {
+      background-color: #f4f9ff;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 25px 0;
+      border: 1px solid #d1e3ff;
+    }
+    .exercise-list li { margin-bottom: 15px; }
+    .pronuncia-guia {
+        font-style: italic;
+        color: #555;
+    }
+    .ipa {
+        font-family: 'Courier New', Courier, monospace;
+        color: #444;
+    }
+    .gabarito-section {
+        background-color: #fff8e1;
+        border: 1px solid #ffecb3;
+        padding: 20px;
+        margin-top: 40px;
+        border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>📘 Aula 13: Meus Hobbies Favoritos 🇮🇹<br>(I Miei Hobby Preferiti)</h1>
+
+<!-- Introdução -->
+<h2>1. Introdução</h2>
+<p><em>Ciao e benvenuto/a!</em> Uma das melhores maneiras de conhecer novas pessoas é falar sobre o que gostamos de fazer no nosso tempo livre (<em>il tempo libero</em>). Na aula de hoje, vamos aprender a falar sobre nossos hobbies, esportes e atividades favoritas. Para isso, vamos dominar três verbos extremamente úteis: os <strong>verbos modais</strong>. Eles nos permitem expressar desejos (<strong>volere</strong> - querer), habilidades e permissões (<strong>potere</strong> - poder), e obrigações (<strong>dovere</strong> - dever). Com estes verbos, sua capacidade de comunicação se tornará muito mais flexível e completa. <em>Allora, cosa vuoi imparare oggi?</em> (Então, o que você quer aprender hoje?)</p>
+
+<!-- Vocabulário -->
+<h2>2. Vocabulário-chave: Hobbies e Tempo Livre</h2>
+<table>
+  <tr>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+  </tr>
+  <tr>
+    <td><strong>L'hobby / Il passatempo</strong> <button class="audio-link" onclick="playAudio('L\'hobby')">🔊</button></td>
+    <td>O hobby / O passatempo<br><span class="ipa">/ˈlɔb.bi/, /il pas.saˈtɛm.po/</span><br><span class="pronuncia-guia">(LÓ-bi / Il pas-sa-TÊM-po)</span></td>
+    <td><strong>La palestra</strong> <button class="audio-link" onclick="playAudio('La palestra')">🔊</button></td>
+    <td>A academia<br><span class="ipa">/la paˈlɛ.stra/</span><br><span class="pronuncia-guia">(La pa-LÉS-tra)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il tempo libero</strong> <button class="audio-link" onclick="playAudio('Il tempo libero')">🔊</button></td>
+    <td>O tempo livre<br><span class="ipa">/il ˈtɛm.po ˈli.be.ro/</span><br><span class="pronuncia-guia">(Il TÊM-po LÍ-be-ro)</span></td>
+    <td><strong>La squadra</strong> <button class="audio-link" onclick="playAudio('La squadra')">🔊</button></td>
+    <td>A equipe, o time<br><span class="ipa">/la ˈskwa.dra/</span><br><span class="pronuncia-guia">(La SKUÁ-dra)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Leggere</strong> <button class="audio-link" onclick="playAudio('Leggere')">🔊</button></td>
+    <td>Ler<br><span class="ipa">/ˈlɛd.dʒe.re/</span><br><span class="pronuncia-guia">(LÉ-dje-re)</span></td>
+    <td><strong>Il tifoso / La tifosa</strong> <button class="audio-link" onclick="playAudio('Il tifoso')">🔊</button></td>
+    <td>O torcedor / A torcedora<br><span class="ipa">/il tiˈfo.zo/</span><br><span class="pronuncia-guia">(Il ti-FÔ-zo)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Ascoltare la musica</strong> <button class="audio-link" onclick="playAudio('Ascoltare la musica')">🔊</button></td>
+    <td>Escutar música<br><span class="ipa">/a.skolˈta.re la ˈmu.zi.ka/</span><br><span class="pronuncia-guia">(As-col-TÁ-re la MÚ-zi-ca)</span></td>
+    <td><strong>L'allenamento</strong> <button class="audio-link" onclick="playAudio('L\'allenamento')">🔊</button></td>
+    <td>O treino<br><span class="ipa">/lal.le.naˈmen.to/</span><br><span class="pronuncia-guia">(Lal-le-na-MÊN-to)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Guardare un film</strong> <button class="audio-link" onclick="playAudio('Guardare un film')">🔊</button></td>
+    <td>Assistir a um filme<br><span class="ipa">/ɡwarˈda.re un ˈfilm/</span><br><span class="pronuncia-guia">(Guar-DÁ-re un film)</span></td>
+    <td><strong>La partita</strong> <button class="audio-link" onclick="playAudio('La partita')">🔊</button></td>
+    <td>A partida, o jogo<br><span class="ipa">/la parˈti.ta/</span><br><span class="pronuncia-guia">(La par-TÍ-ta)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Suonare uno strumento</strong> <button class="audio-link" onclick="playAudio('Suonare uno strumento')">🔊</button></td>
+    <td>Tocar um instrumento<br><span class="ipa">/swoˈna.re ˈu.no struˈmen.to/</span><br><span class="pronuncia-guia">(Suo-NÁ-re Ú-no stru-MÊN-to)</span></td>
+    <td><strong>Vincere</strong> <button class="audio-link" onclick="playAudio('Vincere')">🔊</button></td>
+    <td>Vencer<br><span class="ipa">/ˈvin.tʃe.re/</span><br><span class="pronuncia-guia">(VÍN-tche-re)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Dipingere</strong> <button class="audio-link" onclick="playAudio('Dipingere')">🔊</button></td>
+    <td>Pintar<br><span class="ipa">/diˈpin.dʒe.re/</span><br><span class="pronuncia-guia">(Di-PÍN-dje-re)</span></td>
+    <td><strong>Perdere</strong> <button class="audio-link" onclick="playAudio('Perdere')">🔊</button></td>
+    <td>Perder<br><span class="ipa">/ˈpɛr.de.re/</span><br><span class="pronuncia-guia">(PÉR-de-re)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Cucinare</strong> <button class="audio-link" onclick="playAudio('Cucinare')">🔊</button></td>
+    <td>Cozinhar<br><span class="ipa">/ku.tʃiˈna.re/</span><br><span class="pronuncia-guia">(Cu-tchi-NÁ-re)</span></td>
+    <td><strong>Fare una passeggiata</strong> <button class="audio-link" onclick="playAudio('Fare una passeggiata')">🔊</button></td>
+    <td>Fazer um passeio<br><span class="ipa">/ˈfa.re ˈu.na pas.sedˈdʒa.ta/</span><br><span class="pronuncia-guia">(FÁ-re Ú-na pas-se-DJÁ-ta)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Il calcio</strong> <button class="audio-link" onclick="playAudio('Il calcio')">🔊</button></td>
+    <td>O futebol<br><span class="ipa">/il ˈkal.tʃo/</span><br><span class="pronuncia-guia">(Il CÁL-tcho)</span></td>
+    <td><strong>Andare in bicicletta</strong> <button class="audio-link" onclick="playAudio('Andare in bicicletta')">🔊</button></td>
+    <td>Andar de bicicleta<br><span class="ipa">/anˈda.re in bi.tʃiˈklet.ta/</span><br><span class="pronuncia-guia">(An-DÁ-re in bi-tchi-CLÉT-ta)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Il nuoto</strong> <button class="audio-link" onclick="playAudio('Il nuoto')">🔊</button></td>
+    <td>A natação<br><span class="ipa">/il ˈnwɔ.to/</span><br><span class="pronuncia-guia">(Il NUÔ-to)</span></td>
+    <td><strong>Uscire con gli amici</strong> <button class="audio-link" onclick="playAudio('Uscire con gli amici')">🔊</button></td>
+    <td>Sair com os amigos<br><span class="ipa">/uʃˈʃi.re kon ʎi aˈmi.tʃi/</span><br><span class="pronuncia-guia">(U-SHÍ-re con lhi a-MÍ-tchi)</span></td>
+  </tr>
+</table>
+
+<!-- Gramática Essencial -->
+<h2>3. Gramática Essencial</h2>
+<div class="nota-gramatical">
+  <h4>💡 Os Verbos Modais (I Verbi Modali)</h4>
+  <p>Os verbos modais — <strong>dovere</strong> (dever, ter que), <strong>potere</strong> (poder) e <strong>volere</strong> (querer) — são chamados assim porque eles "modificam" o verbo principal, expressando uma obrigação, possibilidade ou desejo. A estrutura principal é simples: eles são quase sempre seguidos por um verbo no <strong>infinitivo</strong>. Todos os três são irregulares.</p>
+  
+  <h4>Conjugação dos Verbos Modais</h4>
+   <table>
+    <tr><th>Pessoa</th><th>DOVERE (Dever) + 🔊</th><th>POTERE (Poder) + 🔊</th><th>VOLERE (Querer) + 🔊</th></tr>
+    <tr><td>Io</td><td><strong>devo</strong> <button class="audio-link" onclick="playAudio('devo')">🔊</button></td><td><strong>posso</strong> <button class="audio-link" onclick="playAudio('posso')">🔊</button></td><td><strong>voglio</strong> <button class="audio-link" onclick="playAudio('voglio')">🔊</button></td></tr>
+    <tr><td>Tu</td><td><strong>devi</strong> <button class="audio-link" onclick="playAudio('devi')">🔊</button></td><td><strong>puoi</strong> <button class="audio-link" onclick="playAudio('puoi')">🔊</button></td><td><strong>vuoi</strong> <button class="audio-link" onclick="playAudio('vuoi')">🔊</button></td></tr>
+    <tr><td>Lui/Lei</td><td><strong>deve</strong> <button class="audio-link" onclick="playAudio('deve')">🔊</button></td><td><strong>può</strong> <button class="audio-link" onclick="playAudio('può')">🔊</button></td><td><strong>vuole</strong> <button class="audio-link" onclick="playAudio('vuole')">🔊</button></td></tr>
+    <tr><td>Noi</td><td><strong>dobbiamo</strong> <button class="audio-link" onclick="playAudio('dobbiamo')">🔊</button></td><td><strong>possiamo</strong> <button class="audio-link" onclick="playAudio('possiamo')">🔊</button></td><td><strong>vogliamo</strong> <button class="audio-link" onclick="playAudio('vogliamo')">🔊</button></td></tr>
+    <tr><td>Voi</td><td><strong>dovete</strong> <button class="audio-link" onclick="playAudio('dovete')">🔊</button></td><td><strong>potete</strong> <button class="audio-link" onclick="playAudio('potete')">🔊</button></td><td><strong>volete</strong> <button class="audio-link" onclick="playAudio('volete')">🔊</button></td></tr>
+    <tr><td>Loro</td><td><strong>devono</strong> <button class="audio-link" onclick="playAudio('devono')">🔊</button></td><td><strong>possono</strong> <button class="audio-link" onclick="playAudio('possono')">🔊</button></td><td><strong>vogliono</strong> <button class="audio-link" onclick="playAudio('vogliono')">🔊</button></td></tr>
+  </table>
+
+  <h4>Exemplos da Estrutura: Modale + Infinito</h4>
+  <table>
+      <tr><th>Verbo Modal</th><th>Significado</th><th>Exemplo + Áudio</th></tr>
+      <tr><td><strong>DOVERE</strong></td><td>Obrigação / Necessidade</td><td>Stasera <strong>devo studiare</strong> per l'esame. <button class="audio-link" onclick="playAudio('Stasera devo studiare per l\'esame.')">🔊</button> (Esta noite eu tenho que estudar para a prova.)</td></tr>
+      <tr><td><strong>POTERE</strong></td><td>Permissão / Habilidade / Possibilidade</td><td><strong>Posso</strong> entrare? <button class="audio-link" onclick="playAudio('Posso entrare?')">🔊</button> (Posso entrar?)</td></tr>
+      <tr><td><strong>VOLERE</strong></td><td>Desejo / Vontade</td><td><strong>Voglio</strong> imparare a suonare la chitarra. <button class="audio-link" onclick="playAudio('Voglio imparare a suonare la chitarra.')">🔊</button> (Quero aprender a tocar violão.)</td></tr>
+  </table>
+  <p><strong>Nota:</strong> <em>Volere</em> é um desejo forte. Para ser mais educado, especialmente ao pedir algo, os italianos usam o condicional <em>vorrei</em> (gostaria), que veremos mais adiante.</p>
+</div>
+
+<!-- Frases Essenciais -->
+<h2>4. Frases Essenciais para o Dia a Dia</h2>
+<table>
+    <tr><th>Italiano + Áudio</th><th>Pronúncia (IPA / Simplificada)</th><th>Tradução</th></tr>
+    <tr><td>1. Cosa ti piace fare nel tempo libero? <button class="audio-link" onclick="playAudio('Cosa ti piace fare nel tempo libero?')">🔊</button></td><td><span class="ipa">/ˈkɔ.za ti ˈpja.tʃe ˈfa.re nel ˈtɛm.po ˈli.be.ro/</span><br><span class="pronuncia-guia">(CÓ-za ti PIÁ-tche FÁ-re nel TÊM-po LÍ-be-ro?)</span></td><td>O que você gosta de fazer no tempo livre?</td></tr>
+    <tr><td>2. Voglio imparare a cucinare bene. <button class="audio-link" onclick="playAudio('Voglio imparare a cucinare bene.')">🔊</button></td><td><span class="ipa">/ˈvɔʎ.ʎo im.paˈra.re a ku.tʃiˈna.re ˈbɛ.ne/</span><br><span class="pronuncia-guia">(VÓ-lho im-pa-RÁ-re a cu-tchi-NÁ-re BÉ-ne)</span></td><td>Eu quero aprender a cozinhar bem.</td></tr>
+    <tr><td>3. Puoi giocare a calcio con noi? <button class="audio-link" onclick="playAudio('Puoi giocare a calcio con noi?')">🔊</button></td><td><span class="ipa">/ˈpwɔi dʒoˈka.re a ˈkal.tʃo kon ˈnoi/</span><br><span class="pronuncia-guia">(PUÓI djo-CÁ-re a CÁL-tcho con nói?)</span></td><td>Você pode jogar futebol conosco?</td></tr>
+    <tr><td>4. No, mi dispiace. Devo finire i compiti. <button class="audio-link" onclick="playAudio('No, mi dispiace. Devo finire i compiti.')">🔊</button></td><td><span class="ipa">/ˈnɔ mi diˈspja.tʃe ˈde.vo fiˈni.re i ˈkom.pi.ti/</span><br><span class="pronuncia-guia">(Nó, mi dis-PIÁ-tche. DÊ-vo fi-NÍ-re i CÔM-pi-ti)</span></td><td>Não, sinto muito. Tenho que terminar as tarefas.</td></tr>
+    <tr><td>5. Vogliamo andare al concerto questo sabato. <button class="audio-link" onclick="playAudio('Vogliamo andare al concerto questo sabato.')">🔊</button></td><td><span class="ipa">/voʎˈʎa.mo anˈda.re al konˈtʃɛr.to ˈkwe.sto ˈsa.ba.to/</span><br><span class="pronuncia-guia">(Vo-LHIÁ-mo an-DÁ-re al con-TCHÉR-to QUÊS-to SÁ-ba-to)</span></td><td>Nós queremos ir ao show neste sábado.</td></tr>
+    <tr><td>6. Potete venire anche voi? <button class="audio-link" onclick="playAudio('Potete venire anche voi?')">🔊</button></td><td><span class="ipa">/poˈte.te veˈni.re ˈaŋ.ke ˈvoi/</span><br><span class="pronuncia-guia">(Po-TÊ-te ve-NÍ-re ÁN-ke vói?)</span></td><td>Vocês podem vir também?</td></tr>
+    <tr><td>7. Certo! Possiamo prendere la mia macchina. <button class="audio-link" onclick="playAudio('Certo! Possiamo prendere la mia macchina.')">🔊</button></td><td><span class="ipa">/ˈtʃɛr.to posˈsja.mo ˈprɛn.de.re la ˈmi.a ˈmak.ki.na/</span><br><span class="pronuncia-guia">(TCHÉR-to! Pos-SIÁ-mo PRÊN-de-re la MÍ-a MÁK-ki-na)</span></td><td>Claro! Podemos pegar o meu carro.</td></tr>
+    <tr><td>8. I bambini devono andare a letto presto. <button class="audio-link" onclick="playAudio('I bambini devono andare a letto presto.')">🔊</button></td><td><span class="ipa">/i bamˈbi.ni ˈde.vo.no anˈda.re a ˈlɛt.to ˈprɛ.sto/</span><br><span class="pronuncia-guia">(I bam-BÍ-ni DÊ-vo-no an-DÁ-re a LÉT-to PRÉS-to)</span></td><td>As crianças têm que ir para a cama cedo.</td></tr>
+    <tr><td>9. Non vogliono dormire, vogliono giocare. <button class="audio-link" onclick="playAudio('Non vogliono dormire, vogliono giocare.')">🔊</button></td><td><span class="ipa">/non ˈvɔʎ.ʎo.no dorˈmi.re ˈvɔʎ.ʎo.no dʒoˈka.re/</span><br><span class="pronuncia-guia">(Non VÓ-lho-no dor-MÍ-re, VÓ-lho-no djo-CÁ-re)</span></td><td>Elas não querem dormir, querem brincar.</td></tr>
+    <tr><td>10. Luca sa suonare la chitarra, ma non sa cantare. <button class="audio-link" onclick="playAudio('Luca sa suonare la chitarra, ma non sa cantare.')">🔊</button></td><td><span class="ipa">/ˈlu.ka sa swoˈna.re la kiˈtar.ra ma non sa kanˈta.re/</span><br><span class="pronuncia-guia">(LÚ-ca sá suo-NÁ-re la qui-TÁR-ra, ma non sá can-TÁ-re)</span></td><td>Luca sabe tocar violão, mas não sabe cantar.</td></tr>
+    <tr><td>11. Scusi, posso fare una domanda? <button class="audio-link" onclick="playAudio('Scusi, posso fare una domanda?')">🔊</button></td><td><span class="ipa">/ˈsku.zi ˈpɔs.so ˈfa.re ˈu.na doˈman.da/</span><br><span class="pronuncia-guia">(SCÚ-zi, PÓS-so FÁ-re Ú-na do-MÁN-da?)</span></td><td>Com licença, posso fazer uma pergunta?</td></tr>
+    <tr><td>12. Non posso venire, devo lavorare fino a tardi. <button class="audio-link" onclick="playAudio('Non posso venire, devo lavorare fino a tardi.')">🔊</button></td><td><span class="ipa">/non ˈpɔs.so veˈni.re ˈde.vo la.voˈra.re ˈfi.no a ˈtar.di/</span><br><span class="pronuncia-guia">(Non PÓS-so ve-NÍ-re, DÊ-vo la-vo-RÁ-re FÍ-no a TÁR-di)</span></td><td>Não posso ir, tenho que trabalhar até tarde.</td></tr>
+    <tr><td>13. Cosa volete mangiare per cena? <button class="audio-link" onclick="playAudio('Cosa volete mangiare per cena?')">🔊</button></td><td><span class="ipa">/ˈkɔ.za voˈle.te manˈdʒa.re per ˈtʃe.na/</span><br><span class="pronuncia-guia">(CÓ-za vo-LÊ-te man-DJÁ-re per TCHÊ-na?)</span></td><td>O que vocês querem comer no jantar?</td></tr>
+    <tr><td>14. Vogliamo ordinare una pizza. <button class="audio-link" onclick="playAudio('Vogliamo ordinare una pizza.')">🔊</button></td><td><span class="ipa">/voʎˈʎa.mo or.diˈna.re ˈu.na ˈpit.tsa/</span><br><span class="pronuncia-guia">(Vo-LHIÁ-mo or-di-NÁ-re Ú-na PÍT-tsa)</span></td><td>Nós queremos pedir uma pizza.</td></tr>
+    <tr><td>15. Non devi fumare qui dentro. È vietato. <button class="audio-link" onclick="playAudio('Non devi fumare qui dentro. È vietato.')">🔊</button></td><td><span class="ipa">/non ˈde.vi fuˈma.re kwi ˈden.tro ɛ vjeˈta.to/</span><br><span class="pronuncia-guia">(Non DÊ-vi fu-MÁ-re cuí DÊN-tro. É vie-TÁ-to)</span></td><td>Você não deve fumar aqui dentro. É proibido.</td></tr>
+    <tr><td>16. In Italia si deve sempre convalidare il biglietto. <button class="audio-link" onclick="playAudio('In Italia si deve sempre convalidare il biglietto.')">🔊</button></td><td><span class="ipa">/in iˈta.lja si ˈde.ve ˈsɛm.pre kon.va.liˈda.re il biʎˈʎet.to/</span><br><span class="pronuncia-guia">(In i-TÁ-lia si DÊ-ve SÊM-pre con-va-li-DÁ-re il bi-LHÉT-to)</span></td><td>Na Itália deve-se sempre validar a passagem.</td></tr>
+    <tr><td>17. Puoi parlare più lentamente, per favore? <button class="audio-link" onclick="playAudio('Puoi parlare più lentamente, per favore?')">🔊</button></td><td><span class="ipa">/ˈpwɔi parˈla.re ˈpju len.taˈmen.te per faˈvo.re/</span><br><span class="pronuncia-guia">(PUÓI par-LÁ-re piú len-ta-MÊN-te, per fa-VÔ-re?)</span></td><td>Você pode falar mais devagar, por favor?</td></tr>
+    <tr><td>18. Non posso, ho un altro impegno. <button class="audio-link" onclick="playAudio('Non posso, ho un altro impegno.')">🔊</button></td><td><span class="ipa">/non ˈpɔs.so ɔ un ˈal.tro imˈpeɲ.ɲo/</span><br><span class="pronuncia-guia">(Non PÓS-so, ó un ÁL-tro im-PÊ-nho)</span></td><td>Não posso, tenho outro compromisso.</td></tr>
+    <tr><td>19. Giulia vuole fare una passeggiata. <button class="audio-link" onclick="playAudio('Giulia vuole fare una passeggiata.')">🔊</button></td><td><span class="ipa">/ˈdʒu.lja ˈvwɔ.le ˈfa.re ˈu.na pas.sedˈdʒa.ta/</span><br><span class="pronuncia-guia">(DJÚ-lia VUÔ-le FÁ-re Ú-na pas-se-DJÁ-ta)</span></td><td>Giulia quer dar um passeio.</td></tr>
+    <tr><td>20. Vuoi venire con lei? <button class="audio-link" onclick="playAudio('Vuoi venire con lei?')">🔊</button></td><td><span class="ipa">/ˈvwɔi veˈni.re kon ˈlɛi/</span><br><span class="pronuncia-guia">(VUÓI ve-NÍ-re con léi?)</span></td><td>Você quer ir com ela?</td></tr>
+    <tr><td>21. Cosa possiamo fare questo fine settimana? <button class="audio-link" onclick="playAudio('Cosa possiamo fare questo fine settimana?')">🔊</button></td><td><span class="ipa">/ˈkɔ.za posˈsja.mo ˈfa.re ˈkwe.sto ˈfi.ne set.tiˈma.na/</span><br><span class="pronuncia-guia">(CÓ-za pos-SIÁ-mo FÁ-re QUÊS-to FÍ-ne set-ti-MÁ-na?)</span></td><td>O que podemos fazer neste fim de semana?</td></tr>
+    <tr><td>22. Possiamo andare al mare o in montagna. <button class="audio-link" onclick="playAudio('Possiamo andare al mare o in montagna.')">🔊</button></td><td><span class="ipa">/posˈsja.mo anˈda.re al ˈma.re o in monˈtaɲ.ɲa/</span><br><span class="pronuncia-guia">(Pos-SIÁ-mo an-DÁ-re al MÁ-re o in mon-TÁ-nha)</span></td><td>Podemos ir ao mar ou à montanha.</td></tr>
+    <tr><td>23. Non devi preoccuparti, va tutto bene. <button class="audio-link" onclick="playAudio('Non devi preoccuparti, va tutto bene.')">🔊</button></td><td><span class="ipa">/non ˈde.vi pre.ok.kuˈpar.ti va ˈtut.to ˈbɛ.ne/</span><br><span class="pronuncia-guia">(Non DÊ-vi pre-ok-ku-PÁR-ti, vá TÚT-to BÉ-ne)</span></td><td>Você não precisa se preocupar, está tudo bem.</td></tr>
+    <tr><td>24. Vogliamo vincere questa partita! <button class="audio-link" onclick="playAudio('Vogliamo vincere questa partita!')">🔊</button></td><td><span class="ipa">/voʎˈʎa.mo ˈvin.tʃe.re ˈkwe.sta parˈti.ta/</span><br><span class="pronuncia-guia">(Vo-LHIÁ-mo VÍN-tche-re QUÊS-ta par-TÍ-ta!)</span></td><td>Nós queremos vencer esta partida!</td></tr>
+    <tr><td>25. Domani non devo alzarmi presto. <button class="audio-link" onclick="playAudio('Domani non devo alzarmi presto.')">🔊</button></td><td><span class="ipa">/doˈma.ni non ˈde.vo alˈtsar.mi ˈprɛ.sto/</span><br><span class="pronuncia-guia">(Do-MÁ-ni non DÊ-vo al-TSÁR-mi PRÉS-to)</span></td><td>Amanhã não preciso me levantar cedo.</td></tr>
+    <tr><td>26. Posso dormire fino a tardi. <button class="audio-link" onclick="playAudio('Posso dormire fino a tardi.')">🔊</button></td><td><span class="ipa">/ˈpɔs.so dorˈmi.re ˈfi.no a ˈtar.di/</span><br><span class="pronuncia-guia">(PÓS-so dor-MÍ-re FÍ-no a TÁR-di)</span></td><td>Posso dormir até tarde.</td></tr>
+    <tr><td>27. Loro non possono venire, hanno da fare. <button class="audio-link" onclick="playAudio('Loro non possono venire, hanno da fare.')">🔊</button></td><td><span class="ipa">/ˈlo.ro non ˈpɔs.so.no veˈni.re ˈan.no da ˈfa.re/</span><br><span class="pronuncia-guia">(LÔ-ro non PÓS-so-no ve-NÍ-re, ÁN-no da FÁ-re)</span></td><td>Eles não podem vir, têm o que fazer.</td></tr>
+    <tr><td>28. Volete fare un allenamento in palestra? <button class="audio-link" onclick="playAudio('Volete fare un allenamento in palestra?')">🔊</button></td><td><span class="ipa">/voˈle.te ˈfa.re un al.le.naˈmen.to in paˈlɛ.stra/</span><br><span class="pronuncia-guia">(Vo-LÊ-te FÁ-re un al-le-na-MÊN-to in pa-LÉS-tra?)</span></td><td>Vocês querem fazer um treino na academia?</td></tr>
+    <tr><td>29. Non vogliamo perdere la partita. <button class="audio-link" onclick="playAudio('Non vogliamo perdere la partita.')">🔊</button></td><td><span class="ipa">/non voʎˈʎa.mo ˈpɛr.de.re la parˈti.ta/</span><br><span class="pronuncia-guia">(Non vo-LHIÁ-mo PÉR-de-re la par-TÍ-ta)</span></td><td>Nós não queremos perder o jogo.</td></tr>
+    <tr><td>30. Devo andare a fare la spesa. <button class="audio-link" onclick="playAudio('Devo andare a fare la spesa.')">🔊</button></td><td><span class="ipa">/ˈde.vo anˈda.re a ˈfa.re la ˈspe.za/</span><br><span class="pronuncia-guia">(DÊ-vo an-DÁ-re a FÁ-re la SPÊ-za)</span></td><td>Eu tenho que ir fazer as compras.</td></tr>
+    <tr><td>31. Puoi andare in bicicletta in città. <button class="audio-link" onclick="playAudio('Puoi andare in bicicletta in città.')">🔊</button></td><td><span class="ipa">/ˈpwɔi anˈda.re in bi.tʃiˈklet.ta in tʃitˈta/</span><br><span class="pronuncia-guia">(PUÓI an-DÁ-re in bi-tchi-CLÉT-ta in tchi-TÁ)</span></td><td>Você pode andar de bicicleta na cidade.</td></tr>
+    <tr><td>32. Che squadra di calcio tifi? <button class="audio-link" onclick="playAudio('Che squadra di calcio tifi?')">🔊</button></td><td><span class="ipa">/ke ˈskwa.dra di ˈkal.tʃo ˈti.fi/</span><br><span class="pronuncia-guia">(Ke SKUÁ-dra di CÁL-tcho TÍ-fi?)</span></td><td>Para qual time de futebol você torce?</td></tr>
+    <tr><td>33. Sono un tifoso della Juventus. <button class="audio-link" onclick="playAudio('Sono un tifoso della Juventus.')">🔊</button></td><td><span class="ipa">/ˈso.no un tiˈfo.zo ˈdel.la juˈvɛn.tus/</span><br><span class="pronuncia-guia">(SÔ-no un ti-FÔ-zo DÉL-la iu-VÊN-tus)</span></td><td>Sou um torcedor da Juventus.</td></tr>
+    <tr><td>34. Vuoi venire a nuotare con me? <button class="audio-link" onclick="playAudio('Vuoi venire a nuotare con me?')">🔊</button></td><td><span class="ipa">/ˈvwɔi veˈni.re a nwoˈta.re kom me/</span><br><span class="pronuncia-guia">(VUÓI ve-NÍ-re a nuo-TÁ-re com mé?)</span></td><td>Você quer vir nadar comigo?</td></tr>
+    <tr><td>35. Oggi non posso, devo pulire casa. <button class="audio-link" onclick="playAudio('Oggi non posso, devo pulire casa.')">🔊</button></td><td><span class="ipa">/ˈɔd.dʒi non ˈpɔs.so ˈde.vo puˈli.re ˈka.za/</span><br><span class="pronuncia-guia">(Ó-dji non PÓS-so, DÊ-vo pu-LÍ-re CÁ-za)</span></td><td>Hoje não posso, tenho que limpar a casa.</td></tr>
+    <tr><td>36. Dobbiamo comprare i biglietti per il cinema. <button class="audio-link" onclick="playAudio('Dobbiamo comprare i biglietti per il cinema.')">🔊</button></td><td><span class="ipa">/dobˈbja.mo komˈpra.re i biʎˈʎet.ti per il ˈtʃi.ne.ma/</span><br><span class="pronuncia-guia">(Dob-BIÁ-mo com-PRÁ-re i bi-LHÉT-ti per il TCHÍ-ne-ma)</span></td><td>Temos que comprar os ingressos para o cinema.</td></tr>
+    <tr><td>37. Mio fratello vuole diventare un musicista. <button class="audio-link" onclick="playAudio('Mio fratello vuole diventare un musicista.')">🔊</button></td><td><span class="ipa">/ˈmi.o fraˈtɛl.lo ˈvwɔ.le di.venˈta.re um mu.ziˈtʃi.sta/</span><br><span class="pronuncia-guia">(MÍ-o fra-TÉL-lo VUÔ-le di-ven-TÁ-re um mu-zi-TCHÍ-sta)</span></td><td>Meu irmão quer se tornar um músico.</td></tr>
+    <tr><td>38. Puoi prestarmi la tua penna? <button class="audio-link" onclick="playAudio('Puoi prestarmi la tua penna?')">🔊</button></td><td><span class="ipa">/ˈpwɔi preˈstar.mi la ˈtu.a ˈpen.na/</span><br><span class="pronuncia-guia">(PUÓI pres-TÁR-mi la TÚ-a PÉN-na?)</span></td><td>Você pode me emprestar sua caneta?</td></tr>
+    <tr><td>39. I miei genitori non vogliono un cane. <button class="audio-link" onclick="playAudio('I miei genitori non vogliono un cane.')">🔊</button></td><td><span class="ipa">/i ˈmjɛ.i dʒe.niˈto.ri non ˈvɔʎ.ʎo.no un ˈka.ne/</span><br><span class="pronuncia-guia">(I miêi dje-ni-TÔ-ri non VÓ-lho-no un CÁ-ne)</span></td><td>Meus pais não querem um cachorro.</td></tr>
+    <tr><td>40. Devo fare più allenamento. <button class="audio-link" onclick="playAudio('Devo fare più allenamento.')">🔊</button></td><td><span class="ipa">/ˈde.vo ˈfa.re ˈpju al.le.naˈmen.to/</span><br><span class="pronuncia-guia">(DÊ-vo FÁ-re piú al-le-na-MÊN-to)</span></td><td>Tenho que treinar mais.</td></tr>
+    <tr><td>41. Che sport volete praticare? <button class="audio-link" onclick="playAudio('Che sport volete praticare?')">🔊</button></td><td><span class="ipa">/ke ˈspɔrt voˈle.te pra.tiˈka.re/</span><br><span class="pronuncia-guia">(Ke spórt vo-LÊ-te pra-ti-CÁ-re?)</span></td><td>Que esporte vocês querem praticar?</td></tr>
+    <tr><td>42. Non possiamo uscire, piove. <button class="audio-link" onclick="playAudio('Non possiamo uscire, piove.')">🔊</button></td><td><span class="ipa">/non posˈsja.mo uʃˈʃi.re ˈpjɔ.ve/</span><br><span class="pronuncia-guia">(Non pos-SIÁ-mo u-SHÍ-re, PIÓ-ve)</span></td><td>Não podemos sair, está chovendo.</td></tr>
+    <tr><td>43. Voglio solo riposare questo weekend. <button class="audio-link" onclick="playAudio('Voglio solo riposare questo weekend.')">🔊</button></td><td><span class="ipa">/ˈvɔʎ.ʎo ˈso.lo ri.poˈza.re ˈkwe.sto wiˈkɛnd/</span><br><span class="pronuncia-guia">(VÓ-lho SÔ-lo ri-po-ZÁ-re QUÊS-to uí-kend)</span></td><td>Eu quero apenas descansar neste fim de semana.</td></tr>
+    <tr><td>44. Chi vuole un pezzo di torta? <button class="audio-link" onclick="playAudio('Chi vuole un pezzo di torta?')">🔊</button></td><td><span class="ipa">/ˈki ˈvwɔ.le um ˈpɛt.tso di ˈtor.ta/</span><br><span class="pronuncia-guia">(Qui VUÔ-le um PÉT-tso di TÓR-ta?)</span></td><td>Quem quer um pedaço de bolo?</td></tr>
+    <tr><td>45. Tutti vogliono un pezzo! <button class="audio-link" onclick="playAudio('Tutti vogliono un pezzo!')">🔊</button></td><td><span class="ipa">/ˈtut.ti ˈvɔʎ.ʎo.no um ˈpɛt.tso/</span><br><span class="pronuncia-guia">(TÚT-ti VÓ-lho-no um PÉT-tso!)</span></td><td>Todos querem um pedaço!</td></tr>
+    <tr><td>46. Devo dire una cosa importante. <button class="audio-link" onclick="playAudio('Devo dire una cosa importante.')">🔊</button></td><td><span class="ipa">/ˈde.vo ˈdi.re ˈu.na ˈkɔ.za im.porˈtan.te/</span><br><span class="pronuncia-guia">(DÊ-vo DÍ-re Ú-na CÓ-za im-por-TÁN-te)</span></td><td>Eu tenho que dizer uma coisa importante.</td></tr>
+    <tr><td>47. Non potete entrare senza biglietto. <button class="audio-link" onclick="playAudio('Non potete entrare senza biglietto.')">🔊</button></td><td><span class="ipa">/non poˈte.te enˈtra.re ˈsɛn.tsa biʎˈʎet.to/</span><br><span class="pronuncia-guia">(Non po-TÊ-te en-TRÁ-re SÊN-tsa bi-LHÉT-to)</span></td><td>Vocês não podem entrar sem ingresso.</td></tr>
+    <tr><td>48. Voglio vedere la partita della mia squadra. <button class="audio-link" onclick="playAudio('Voglio vedere la partita della mia squadra.')">🔊</button></td><td><span class="ipa">/ˈvɔʎ.ʎo veˈde.re la parˈti.ta ˈdel.la ˈmi.a ˈskwa.dra/</span><br><span class="pronuncia-guia">(VÓ-lho ve-DÊ-re la par-TÍ-ta DÉL-la MÍ-a SKUÁ-dra)</span></td><td>Eu quero ver o jogo do meu time.</td></tr>
+    <tr><td>49. Puoi accendere la luce? <button class="audio-link" onclick="playAudio('Puoi accendere la luce?')">🔊</button></td><td><span class="ipa">/ˈpwɔi atˈtʃɛn.de.re la ˈlu.tʃe/</span><br><span class="pronuncia-guia">(PUÓI a-TCHÊN-de-re la LÚ-tche?)</span></td><td>Você pode acender a luz?</td></tr>
+    <tr><td>50. Dobbiamo parlare. <button class="audio-link" onclick="playAudio('Dobbiamo parlare.')">🔊</button></td><td><span class="ipa">/dobˈbja.mo parˈla.re/</span><br><span class="pronuncia-guia">(Dob-BIÁ-mo par-LÁ-re)</span></td><td>Temos que conversar.</td></tr>
+</table>
+
+<!-- Texto para Análise -->
+<h2>5. Texto para Análise: Il Calcio, una Fede</h2>
+<p><strong>Leitura em Italiano:</strong></p>
+<p>
+In Italia, il calcio non è semplicemente uno sport, è una fede, una religione. Ogni città, anche la più piccola, ha la sua squadra e i suoi tifosi appassionati. La domenica, il paese si ferma per seguire le partite. I bar si riempiono di persone che guardano la TV e discutono animatamente. Essere un "tifoso" è parte dell'identità di una persona. Si eredita la squadra del cuore dal padre o dal nonno, e si rimane fedeli per tutta la vita. La rivalità tra le squadre delle diverse città, specialmente quelle vicine, è molto forte e si chiama "campanilismo". Per esempio, la partita tra Roma e Lazio o tra Milan e Inter non è solo un gioco, è una questione di onore cittadino. Parlare di calcio è uno dei modi più facili per iniziare una conversazione con un italiano, ma attenzione: è un argomento che può scaldare molto gli animi!
+</p>
+<p><strong>Pergunta:</strong> O que significa "campanilismo" no contexto do futebol italiano?</p>
+<ol type="A">
+  <li>É o nome dado aos torcedores mais fanáticos.</li>
+  <li>É a forte rivalidade entre as equipes de cidades diferentes, especialmente as vizinhas.</li>
+  <li>É o nome do campeonato nacional de futebol.</li>
+</ol>
+
+<!-- Exercícios -->
+<h2>6. Exercícios de Fixação 📝</h2>
+<div class="secao-exercicios">
+  <h4>Exercícios</h4>
+  <ol class="exercise-list">
+    <li>Complete com o verbo modal correto: "Io non _________ uscire stasera, sono stanco." (posso/voglio/devo)</li>
+    <li>Conjugue o verbo na pessoa correta: "Voi cosa (volere) _________ fare?"</li>
+    <li>Complete com o verbo modal correto: "Tu _________ studiare di più per l'esame." (puoi/vuoi/devi)</li>
+    <li>Traduza para o italiano: "Nós podemos ir ao cinema."</li>
+    <li>Complete com o verbo modal correto: "Loro _________ partire domani mattina." (possono/vogliono/devono)</li>
+    <li>Escolha a forma correta: "Noi (dobbiamo/devono) andare."</li>
+    <li>Traduza para o italiano: "Ela não quer comer."</li>
+    <li>Conjugue o verbo na pessoa correta: "Perché non (tu/potere) _________ venire?"</li>
+    <li>Complete a frase: "Scusi, _________ (Lei/potere) aiutarmi?"</li>
+    <li>Traduza para o italiano: "Eu quero uma pizza, por favor."</li>
+  </ol>
+</div>
+
+<!-- Pronúncia -->
+<h2>8. Pronúncia e Repetição 🔉</h2>
+<div class="nota-dica">
+  <h4>Dica de Pronúncia: O Som do `GN`</h4>
+  <p>O som do grupo de letras `GN` é outro som característico do italiano que, felizmente, é muito familiar para nós. Ele é praticamente idêntico ao nosso "NH" em palavras como "ninho" ou "sonho".</p>
+  <p>A língua se espalha pelo céu da boca para produzir este som nasal. Nunca se pronuncia o 'G' e o 'N' separadamente.</p>
+  <ul>
+    <li>Exemplos: o<strong>gn</strong>i (Ô-nhi - cada), monta<strong>gn</strong>a (mon-TÁ-nha - montanha), ba<strong>gn</strong>o (BÁ-nho - banheiro), si<strong>gn</strong>ora (si-NHÔ-ra - senhora), lasa<strong>gn</strong>e (la-ZÁ-nhe).</li>
+  </ul>
+   <p>Pratique este som para falar sobre a sua rotina (<em>ogni giorno</em>) ou sobre a geografia italiana (<em>la Sardegna</em>) com perfeição!</p>
+</div>
+
+<!-- Expressões culturais -->
+<h2>9. Expressões Culturais 🇮🇹</h2>
+<div class="bloco-cultural">
+  <h4>Il Campanilismo</h4>
+  <p>O "campanilismo" é um conceito fundamental para entender a Itália. A palavra vem de "campanile", a torre do sino que é o centro de cada cidade ou vilarejo. O campanilismo é um forte senso de orgulho e identidade local, muitas vezes acompanhado por uma rivalidade intensa com as cidades vizinhas. Isso se manifesta em tudo: na culinária (cada cidade defende que sua receita é a original), nos dialetos e, de forma mais explosiva, nos esportes, especialmente no futebol (<em>il calcio</em>). Um derby entre times da mesma região é muito mais do que um jogo; é uma batalha pelo orgulho local. Entender o campanilismo é entender que a Itália é um mosaico de identidades locais fortes, e não apenas um único país.</p>
+</div>
+
+<!-- Resumo -->
+<h2>10. Resumo da Aula 📑</h2>
+<ul>
+  <li>O vocabulário sobre <strong>hobbies e tempo livre</strong> é essencial para conversas sociais.</li>
+  <li>Os <strong>verbos modais</strong> são usados para expressar desejos (<strong>volere</strong>), permissões/habilidades (<strong>potere</strong>) e obrigações (<strong>dovere</strong>).</li>
+  <li>A estrutura principal é: <strong>verbo modal conjugado + outro verbo no infinitivo</strong> (ex: <em>Voglio mangiare</em>).</li>
+  <li>Todos os três verbos modais são irregulares e precisam ser memorizados.</li>
+</ul>
+
+<!-- Desafio -->
+<h2>11. Desafio da Aula 🚀</h2>
+<p>Descreva seus planos para o próximo fim de semana em 3 frases, usando cada um dos verbos modais uma vez. Exemplo: <em>"Sabato voglio andare al mare. Domenica devo studiare, quindi non posso uscire con gli amici."</em>. Seja criativo/a! <em>In bocca al lupo!</em></p>
+
+<!-- Gabarito -->
+<h2>12. Gabarito 📝</h2>
+<div class="gabarito-section">
+  <h4>Seção 5: Texto para Análise</h4>
+  <p>Resposta correta: <strong>B</strong> (È la forte rivalidade tra le equipes de cidades diferentes, especialmente as vizinhas.)</p>
+  <h4>Seção 6: Exercícios de Fixação</h4>
+  <ol>
+    <li>posso</li>
+    <li>volete</li>
+    <li>devi</li>
+    <li>Noi possiamo andare al cinema.</li>
+    <li>devono</li>
+    <li>dobbiamo</li>
+    <li>Lei non vuole mangiare.</li>
+    <li>puoi</li>
+    <li>può</li>
+    <li>Voglio una pizza, per favore.</li>
+  </ol>
+</div>
+
+<script>
+    function playAudio(text) {
+        if ('speechSynthesis' in window) {
+            // Cancelar qualquer áudio que esteja tocando
+            window.speechSynthesis.cancel();
+            
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'it-IT'; // Define o idioma para Italiano
+            utterance.rate = 0.9; // Velocidade um pouco mais lenta para melhor compreensão
+            
+            window.speechSynthesis.speak(utterance);
+        } else {
+            alert("Desculpe, seu navegador não suporta a funcionalidade de áudio nativa.");
+        }
+    }
+</script>
+
+</body>
+</html>
